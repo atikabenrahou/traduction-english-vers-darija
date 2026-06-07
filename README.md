@@ -1,4 +1,4 @@
-# 🇲🇦 TraductionAya - English to Darija Translator
+# 🇲🇦 Traduction - English to Darija Translator
 
 A powerful and easy-to-use Chrome extension that translates English to **Darija** (Moroccan Arabic dialect) directly in your browser.
 
